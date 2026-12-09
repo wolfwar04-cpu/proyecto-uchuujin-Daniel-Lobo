@@ -1,0 +1,24 @@
+# UCHUUJIN
+
+Shooter espacial 2D con vista cenital desarrollado en C# 
+utilizando Raylib-cs
+
+- Daniel Esteban Lobo Peñaloza
+
+Este es un videojuego de acción espacial dividido en tres niveles con oleadas de naves enemigas, ítems de curación, minimapa en tiempo real, botón de silencio global y combates por fases contra naves nodriza (gemas/ojos, torretas, láseres de riel y núcleo central).
+
++ Controles
+- Ratón: Apuntar en 360°
+- Clic izquierdo: Disparar / interactuar con botones
+- Espacio: Activar propulsor
+- Esc / P: Pausar o reanudar partida
+
++ Estructura del proyecto
+- `Program.cs`: Bucle principal, estados de juego, HUD y menús.
+- Clases de entidades y sistemas: `Nave.cs`, `Enemigo.cs`, `Jefe.cs`, `GemaJefe.cs`, `TorretaJefe.cs`, `Laser.cs`, `LaserRiel.cs`, `ItemCuracion.cs`, `Fondo.cs`, `Minimapa.cs`, `Recursos.cs` y `EstadoJuego.cs`.
+- `recursos/`: Texturas, fuente tipográfica, icono y archivos de audio (configurados para copiarse al directorio de salida).
+
+## Compilación y ejecución
+Abrir la solución en Visual Studio.
+Restaurar dependencias de Raylib-cs.
+Compilar en Release y ejecutar `UCHUUJIN.exe` junto con la carpeta `recursos`.
