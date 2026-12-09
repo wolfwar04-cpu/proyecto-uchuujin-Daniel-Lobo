@@ -1,0 +1,56 @@
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\ambiente.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\BlackOpsOne-Regular.ttf
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\clic en boton.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\compuerta horizontal.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\compuerta vertical.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\cursor en boron.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\disparo enemigo.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\disparo jugador.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\explosion gemas_ojos.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\explosion naves.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\game over.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\gema azul rota.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\gema azul.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\gema morada.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\gema rota morada.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\menu.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\nave azul.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\nave jugador.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\nave morada.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\nave verde.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\nodriza azul.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\nodriza morada.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\nodriza verde.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\nucleo azul.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\nucleo morado.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\nucleo verde.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\ojo verde roto.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\ojo verde.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\panel verde roto.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\propulsor enemigo.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\propulsor jugador.mp3
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\torreta nodriza azul.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\Torreta nodriza.png
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\juego final.exe
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\juego final.deps.json
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\juego final.runtimeconfig.json
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\juego final.dll
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\juego final.pdb
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\Raylib-cs.dll
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\runtimes\browser-wasm\native\raylib.a
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\runtimes\linux-x64\native\libraylib.so
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\runtimes\osx-arm64\native\libraylib.dylib
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\runtimes\osx-x64\native\libraylib.dylib
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\runtimes\win-x64\native\raylib.dll
+C:\Users\Usuario\source\repos\juego final\juego final\bin\Release\net10.0\runtimes\win-x86\native\raylib.dll
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\juego final.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\juego final.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\juego final.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\juego final.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\juego final.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\juego fi.5A1076C2.Up2Date
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\juego final.dll
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\refint\juego final.dll
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\juego final.pdb
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\juego final.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\juego final\juego final\obj\Release\net10.0\ref\juego final.dll
